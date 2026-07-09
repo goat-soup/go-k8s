@@ -13,4 +13,5 @@ func main() {
 	client := k8s.NewClient(config)
 	ctx := context.Background()
 	k8s.ListPods(ctx, client)
+	k8s.ListNodes(ctx, client)
 }
